@@ -1,0 +1,18 @@
+.EEE1EA101XAP :1 ;PANASONIC - EEE1EA101XAP - CAP, 100F, 25V, RADIAL, SMD
+EEE0JA331XP
+*STM C
+*NGS
+*PLB 1="+" 2="-"
+*MXP 2
+*DFN EEE1EA101XAP
+~!Manufacturer_Name (Panasonic)
+~!Manufacturer_Part_Number (EEE1EA101XAP)
+~!Mouser Part Number (-)
+~!Mouser Price/Stock (-)
+~!Arrow Part Number (-)
+~!Arrow Price/Stock (-)
+~!Link Datasheet (http://industrial.panasonic.com/cdbs/www-data/pdf/RDE0000/ABA0000C1142.pdf)
+~!Height (7.8mm)
+~!3D_Model (EEE1EA101XAP)
+EEE1EA101XAP
+1.1!U 2.1!U 

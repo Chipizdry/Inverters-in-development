@@ -1,0 +1,13 @@
+(unit MM)
+
+(package "EEE1EA101XAP"
+    (type UNDEF)
+    (uver 2)
+    (cuser "SamacSys")
+    (uuser "SamacSys")
+    (utime 2021-11-09-17:33:54)
+    (mountForm default
+        (footprintRef "EEE0JA331XP")
+        (spec "System")
+    )
+)

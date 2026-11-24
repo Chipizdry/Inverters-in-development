@@ -1,0 +1,9 @@
+Manufacturer=Panasonic
+PartNumber=EEE1EA101XAP
+PartCategory=Capacitor Polarised
+PackageCategory=Other
+PinCount=2
+Version=6.2
+Released=2019-08-19 08:57:26
+Downloaded=2026-11-05 11:02:03
+3D=Y
